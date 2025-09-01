@@ -5,7 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/danyil-donskyi-558bb2370)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ddlivsha)
-[![Email](https://img.shields.io/badge/Email-dlivsha@gmail.com-red?style=for-the-badge)](mailto:ddlivsha@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ddlivsha@gmail.com-red?style=for-the-badge)](mailto:ddlivsha@gmail.com)
 
 ---
 
